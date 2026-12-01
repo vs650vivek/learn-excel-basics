@@ -100,7 +100,7 @@ Add two headings: `I1` = `Total`, `J1` = `Average`.
 
 ### Quick summary block
 
-Below the data, build this summary (rows 18–22):
+Below the data, build this summary (rows 18–21):
 
 | | C | D (Maths) |
 |---|---|---|
