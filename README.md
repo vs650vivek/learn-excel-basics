@@ -78,6 +78,12 @@ When a feature needs a newer version (for example `XLOOKUP`), the lesson tells y
 
 ---
 
+## 📜 License
+
+This course is free to use, share and adapt under the [MIT License](LICENSE).
+
+---
+
 ## 🤝 Contributing
 
 Found a mistake or want to add an example? Open an issue or a pull request. Suggestions are welcome!
